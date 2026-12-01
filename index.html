@@ -56,6 +56,7 @@ h1 .accent{color:#e8876f}
 .kv dt{color:var(--muted);white-space:nowrap}
 .kv dd{color:var(--ink);font-weight:500}
 .kv dd.pending{color:var(--coral);font-weight:500}
+.kv dd a{word-break:break-all;font-weight:500}
 
 /* ---------- sections ---------- */
 .sec{padding:54px 0 10px}
@@ -66,13 +67,16 @@ h1 .accent{color:#e8876f}
 .cnt p{font-size:15.6px;color:#222f39;margin:14px 0;line-height:1.95}
 .cnt p:first-child{margin-top:18px}
 .cnt h3{font-family:var(--sans);font-size:15px;font-weight:700;color:var(--navy);margin:30px 0 8px;padding-left:12px;border-left:3px solid var(--coral);line-height:1.5}
-.cnt h3 .n{font-weight:300;color:var(--muted);font-size:12.5px;margin-right:8px;font-variant-numeric:tabular-nums}
+.cnt h3 .n{font-weight:700;color:var(--coral);font-size:12px;margin-right:9px;font-variant-numeric:tabular-nums;letter-spacing:.02em}
 .cnt ul{margin:12px 0;padding-left:18px}
 .cnt li{font-size:15.2px;color:#222f39;margin:8px 0;line-height:1.9}
 
 /* quote */
 .quote{border-left:3px solid var(--navy);background:var(--surface);padding:16px 18px;margin:22px 0;font-family:var(--serif);font-size:15.6px;line-height:1.9;color:var(--navy)}
-.cite{font-size:12.4px;color:var(--navy2);white-space:nowrap}
+.cite{font-size:12.4px;color:var(--navy2);white-space:normal}
+.mk{font-weight:700;color:var(--navy);background:linear-gradient(180deg,transparent 62%,rgba(192,74,53,.22) 62%);padding:0 1px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.key{font-weight:700;color:var(--navy2)}
+.num{font-weight:700;color:var(--coral);font-variant-numeric:tabular-nums}
 .refs{list-style:none;padding:0;margin:6px 0 0}
 .refs li{font-size:12.8px;line-height:1.8;color:var(--ink2);padding:8px 0 8px 22px;text-indent:-22px;border-bottom:1px dotted var(--line)}
 .refs li i{font-style:normal;color:var(--muted)}
@@ -93,10 +97,11 @@ h1 .accent{color:#e8876f}
 /* evidence */
 .ev{display:grid;gap:12px;margin:22px 0}
 .ev-c{background:var(--navy);color:#fff;padding:17px 17px 15px;border-top:3px solid var(--coral)}
-.ev-c .v{font-size:26px;font-weight:900;line-height:1.15;letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.ev-c .v{font-size:26px;font-weight:900;line-height:1.15;letter-spacing:-.01em;font-variant-numeric:tabular-nums;color:#ffa184}
 .ev-c .v small{font-size:12px;font-weight:400;color:#a9c2d4;margin-left:4px}
 .ev-c .t{font-size:12.8px;color:#cbd9e4;line-height:1.75;margin-top:8px}
 .ev-c .s{font-size:11px;color:#8fa9bd;margin-top:9px;letter-spacing:.04em}
+.ev-c .v small{color:#f3c5b6}
 
 /* tables */
 .tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:20px 0;border:1px solid var(--line);background:var(--surface)}
@@ -133,6 +138,7 @@ tbody tr:nth-child(even){background:var(--soft)}
 .chart-leg .b{border:1px dashed var(--coral)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
 .chips span{font-size:12.6px;color:var(--navy);background:var(--surface);border:1px solid var(--line);border-left:2px solid var(--coral);padding:6px 11px}
+.chips span b{color:var(--coral);font-weight:700;margin-right:2px}
 .chart-cap{font-size:12.3px;color:var(--muted);line-height:1.75;margin:8px 2px 0}
 
 /* roadmap */
@@ -235,7 +241,7 @@ tbody tr:nth-child(even){background:var(--soft)}
           <dt>聚焦科技</dt><dd>生成式人工智能（大语言模型）</dd>
           <dt>实践经验</dt><dd>高层次人才、青年人才引进十余年</dd>
           <dt>篇幅</dt><dd>约 3000 字，附技能雷达图、工作流程重组图、职业生涯道路图等实物资料</dd>
-          <dt>公开链接</dt><dd><a href="https://s1178873-ui.github.io/1/" target="_blank" rel="noopener">s1178873-ui.github.io/1</a></dd>
+          <dt>公开链接</dt><dd><a href="https://s1178873-ui.github.io/1/" target="_blank" rel="noopener">https://s1178873-ui.github.io/1/</a></dd>
         </dl>
       </aside>
     </div>
@@ -252,10 +258,10 @@ tbody tr:nth-child(even){background:var(--soft)}
     </div>
 
     <div class="cnt">
-      <p>我是高校人事系统的一名行政管理人员，主要工作内容就是教师招聘，从岗位需求论证、招聘公告发布、简历初筛、面试组织到录用签约、入职衔接，整个过程都参与其中，在高层次人才、青年人才引进方面有十余年的实践经验。这份工作看起来是走流程，它处于大学人才战略的最前沿，我们所挑选的每一位教师都会对今后几年的学科建设、课堂教学质量以及学生的成长产生影响。经过十余年的实践，我对招聘的认识也有了一个初步的结论，即招聘不是行政事务的终点，而是人才生态建设的开始。</p>
+      <p>我是高校人事系统的一名行政管理人员，主要工作内容就是教师招聘，从岗位需求论证、招聘公告发布、简历初筛、面试组织到录用签约、入职衔接，整个过程都参与其中，在高层次人才、青年人才引进方面有十余年的实践经验。这份工作看起来是走流程，它处于<span class="key">大学人才战略的最前沿</span>，我们所挑选的每一位教师都会对今后几年的学科建设、课堂教学质量以及学生的成长产生影响。经过十余年的实践，我对招聘的认识也有了一个初步的结论，即<span class="mk">招聘不是行政事务的终点，而是人才生态建设的开始</span>。</p>
 
       <h3><span class="n">1.1</span>历史视角：招聘岗的三次角色跃迁</h3>
-      <p>回顾中国高校教师聘用制度的发展，大致可以分为计划调配、公开招聘、人才竞争三个阶段<span class="cite">（Slaughter &amp; Rhoades, 2004；江珊、刘少雪, 2018）</span>。因此，原来从事事务性的办理手续、归档材料的人员就变成了现在的流程管理者，最后成为现在的战略支撑者。每一次跃迁都是技术、制度和社会需求三者共同作用所导致<span class="cite">（Drucker, 1969）</span>。从今天起，我明白了岗位的价值不在于把流程走得多么熟悉，而是在于在变化到来之前重新认识自己对于组织来说是什么。</p>
+      <p>回顾中国高校教师聘用制度的发展，大致可以分为<span class="key">计划调配、公开招聘、人才竞争</span>三个阶段<span class="cite">（Slaughter &amp; Rhoades, 2004；江珊、刘少雪, 2018）</span>。因此，原来从事事务性的办理手续、归档材料的人员就变成了现在的<span class="key">流程管理者</span>，最后成为现在的<span class="key">战略支撑者</span>。每一次跃迁都是<span class="key">技术、制度和社会需求</span>三者共同作用所导致<span class="cite">（Drucker, 1969）</span>。从今天起，我明白了岗位的价值不在于把流程走得多么熟悉，而是在于在变化到来之前重新认识自己对于组织来说是什么。</p>
     </div>
 
     <div class="road">
@@ -279,22 +285,22 @@ tbody tr:nth-child(even){background:var(--soft)}
 
     <div class="cnt">
       <h3><span class="n">1.2</span>未来工作哲学：技术为用，以人为本</h3>
-      <p>我为自己确定了三条关于职业适应力的原则。第一，“技术为用、以人为本”，任何工具的价值都应当以是否促进人的发展为标准，尤其教师招聘涉及到学术共同体的多样性和公平性，不能被效率的逻辑所左右。第二，“从管控到赋能”即行政管理的现代化，不是把人管得更严格，而是把教师、候选人、同事从重复劳动中解放出来，让他们把精力投入到只有人才能完成的判断、创造、关怀中去。第三，把终身学习当作工作方式，在知识半衰期不断缩短的时代，稳定不是不变，而是不断更新的能力<span class="cite">（Drucker, 1993）</span>。</p>
+      <p>我为自己确定了三条关于职业适应力的原则。第一，“<span class="key">技术为用、以人为本</span>”，任何工具的价值都应当以是否促进人的发展为标准，尤其教师招聘涉及到学术共同体的多样性和公平性，不能被效率的逻辑所左右。第二，“从管控到赋能”即<span class="key">行政管理的现代化</span>，不是把人管得更严格，而是把教师、候选人、同事从重复劳动中解放出来，让他们把精力投入到只有人才能完成的判断、创造、关怀中去。第三，把终身学习当作工作方式，在知识半衰期不断缩短的时代，稳定不是不变，而是不断更新的能力<span class="cite">（Drucker, 1993）</span>。</p>
     </div>
 
     <div class="chips">
-      <span>原则一 · 技术为用、以人为本</span>
-      <span>原则二 · 从管控到赋能</span>
-      <span>原则三 · 把终身学习当作工作方式</span>
+      <span><b>原则一</b> · 技术为用、以人为本</span>
+      <span><b>原则二</b> · 从管控到赋能</span>
+      <span><b>原则三</b> · 把终身学习当作工作方式</span>
     </div>
 
     <div class="quote">
-      我的价值观就是：教育公平、学术多样性、组织的效率。当三者发生矛盾的时候，前两者要优先，这是公共部门的行政人员必须遵守的，也是我职业选择的“压舱石”。
+      我的价值观就是：<span class="mk">教育公平、学术多样性、组织的效率</span>。当三者发生矛盾的时候，前两者要优先，这是公共部门的行政人员必须遵守的，也是我职业选择的“压舱石”。
       <small>价值观排序 · 我的职业压舱石</small>
     </div>
 
     <div class="cnt">
-      <p>由此而形成的这样一个个人画像：一个具有制度意识和数据敏感、以人的发展为归宿、愿意主动拥抱工具而又保持批判性判断的高校人才管理实践者。而这样一份画像，是我今后反思及行动的起点。</p>
+      <p>由此而形成的这样一个个人画像：一个具有制度意识和数据敏感、<span class="key">以人的发展为归宿</span>、愿意主动拥抱工具而又保持批判性判断的高校人才管理实践者。而这样一份画像，是我今后反思及行动的起点。</p>
     </div>
   </div>
 </section>
@@ -312,7 +318,7 @@ tbody tr:nth-child(even){background:var(--soft)}
 
     <div class="cnt">
       <h3><span class="n">2.1</span>技术剖析：生成式AI的能力边界与历史坐标</h3>
-      <p>我所选择的前沿科技是生成式人工智能（以大语言模型为代表）。从历史的角度来说，蒸汽机扩展了体力，电力扩展了能量，互联网扩展了联系，而生成式AI第一次大规模地扩展了“认知劳动”本身，它能够理解和产生、重组文本、图像和代码<span class="cite">（OpenAI et al., 2023）</span>。它不是一次普通的科技更新，而是和印刷术、互联网一样属于同等水平的通用技术<span class="cite">（Brynjolfsson &amp; McAfee, 2014；Autor, 2015）</span>。但是要警惕两种误读，把它当作万能答案机，把它当作洪水猛兽。</p>
+      <p>我所选择的前沿科技是生成式人工智能（以大语言模型为代表）。从历史的角度来说，蒸汽机扩展了体力，电力扩展了能量，互联网扩展了联系，而生成式AI第一次大规模地扩展了<span class="mk">“认知劳动”本身</span>，它能够理解和产生、重组文本、图像和代码<span class="cite">（OpenAI et al., 2023）</span>。它不是一次普通的科技更新，而是和印刷术、互联网一样属于同等水平的<span class="key">通用技术</span><span class="cite">（Brynjolfsson &amp; McAfee, 2014；Autor, 2015）</span>。但是要警惕两种误读，把它当作万能答案机，把它当作洪水猛兽。</p>
     </div>
 
     <div class="panel">
@@ -329,7 +335,7 @@ tbody tr:nth-child(even){background:var(--soft)}
           <p>拒绝接触，让判断失去真实的材料来源，也让岗位在能力结构变化中被边缘化。</p>
         </div>
       </div>
-      <p class="cap">它的真正位置就是高技能的合作伙伴，能够进行模式化的、大范围的、可以被表述出来的工作，但是它并不负责做出价值的判断以及承担相应的责任<span class="cite">（Autor, 2015）</span>。</p>
+      <p class="cap">它的真正位置就是<span class="key">高技能的合作伙伴</span>，能够进行模式化的、大范围的、可以被表述出来的工作，但是它并不负责做出价值的判断以及承担相应的责任<span class="cite">（Autor, 2015）</span>。</p>
     </div>
 
     <div class="cnt">
@@ -360,7 +366,7 @@ tbody tr:nth-child(even){background:var(--soft)}
       </div>
     </div>
 
-    <div class="cmp-note">需要注意的是，提高效率并不一定就提高质量，初筛阶段如果把所有的工作都交给算法，那么就会把“非典型但是有潜力”的候选人给排除掉<span class="cite">（Raghavan et al., 2020；O’Neil, 2016）</span>。</div>
+    <div class="cmp-note">需要注意的是，<span class="mk">提高效率并不一定就提高质量</span>，初筛阶段如果把所有的工作都交给算法，那么就会把“非典型但是有潜力”的候选人给排除掉<span class="cite">（Raghavan et al., 2020；O’Neil, 2016）</span>。</div>
 
     <div class="ev">
       <div class="ev-c">
@@ -376,7 +382,7 @@ tbody tr:nth-child(even){background:var(--soft)}
     </div>
 
     <div class="cnt">
-      <p>这两个例子一正一反，恰好表明：技术所放大的是我们所拥有的制度以及偏见，而不是自动地带来公平<span class="cite">（Noble, 2018；Clauset et al., 2015）</span>。</p>
+      <p>这两个例子一正一反，恰好表明：<span class="mk">技术所放大的是我们所拥有的制度以及偏见</span>，而不是自动地带来公平<span class="cite">（Noble, 2018；Clauset et al., 2015）</span>。</p>
     </div>
 
     <div class="panel">
@@ -451,19 +457,19 @@ tbody tr:nth-child(even){background:var(--soft)}
 
     <div class="cnt">
       <h3><span class="n">3.1</span>痛点诊断：效率背后的“人”的代价</h3>
-      <p>根据工作观察，招聘团队存在的四种主要问题：一是季节性的超负荷，即在招聘旺季时会接收到大量简历和面试，长期处于高压状态，容易产生职业倦怠<span class="cite">（Trist &amp; Bamforth, 1951）</span>；二是成就感低下，把大量时间花在排期、催办、格式校对上，使得“选到好老师”的价值被稀释；三是候选人体验断层，由于反馈缓慢、信息不透明，不仅损害了学校的声誉，也让招聘人员反复承受口碑的压力；四是团队归属感淡薄，把人分到不同的部门，缺乏共同成长、相互支持的机制。在这些痛处上一直被忽视的是心理健康的状况以及激励的因素。</p>
+      <p>根据工作观察，招聘团队存在的四种主要问题：一是季节性的超负荷，即在招聘旺季时会接收到大量简历和面试，长期处于高压状态，容易产生职业倦怠<span class="cite">（Trist &amp; Bamforth, 1951）</span>；二是成就感低下，把大量时间花在排期、催办、格式校对上，使得“选到好老师”的价值被稀释；三是候选人体验断层，由于反馈缓慢、信息不透明，不仅损害了学校的声誉，也让招聘人员反复承受口碑的压力；四是团队归属感淡薄，把人分到不同的部门，缺乏共同成长、相互支持的机制。在这些痛处上，<span class="mk">一直被忽视的是心理健康的状况以及激励的因素</span>。</p>
     </div>
 
     <div class="chips">
-      <span>痛点一 · 季节性超负荷</span>
-      <span>痛点二 · 成就感低下</span>
-      <span>痛点三 · 候选人体验断层</span>
-      <span>痛点四 · 团队归属感淡薄</span>
+      <span><b>痛点一</b> · 季节性超负荷</span>
+      <span><b>痛点二</b> · 成就感低下</span>
+      <span><b>痛点三</b> · 候选人体验断层</span>
+      <span><b>痛点四</b> · 团队归属感淡薄</span>
     </div>
 
     <div class="cnt">
       <h3><span class="n">3.2</span>创新方案：“人机协同 · 招聘福祉支持系统”</h3>
-      <p>我用设计思维（共情、定义、构思、原型、测试）<span class="cite">（Brown, 2008）</span>提出了一个工作场所机制的改善，主要是用AI来处理事务，用机制来解决人的问题。</p>
+      <p>我用设计思维（共情、定义、构思、原型、测试）<span class="cite">（Brown, 2008）</span>提出了一个工作场所机制的改善，主要是<span class="mk">用AI来处理事务，用机制来解决人的问题</span>。</p>
     </div>
 
     <div class="panel">
@@ -504,7 +510,7 @@ tbody tr:nth-child(even){background:var(--soft)}
 
     <div class="panel">
       <h4>方案的理论依据</h4>
-      <p style="font-size:14px;color:var(--ink2);line-height:1.9">该方案的理论依据就是自我决定理论<span class="cite">（Deci &amp; Ryan, 1985, 2000）</span>（自主感、胜任感、归属感属于内在动机的三大来源）以及赫茨伯格的双因素理论<span class="cite">（Herzberg et al., 1959）</span>（成就感、认可、责任等激励因素才能真正提高满意度）。方案不把人管得更好，而是把人支持得更好，当招聘人员从事务中解放出来，得到认可和支持的时候，他们才有能力把人文关怀带给候选人，从而形成良性循环。这也是我把员工福祉和候选人体验放在同一个设计图上的原因，被善待的员工，才有可能去善待他人。</p>
+      <p style="font-size:14px;color:var(--ink2);line-height:1.9">该方案的理论依据就是自我决定理论<span class="cite">（Deci &amp; Ryan, 1985, 2000）</span>（自主感、胜任感、归属感属于内在动机的三大来源）以及赫茨伯格的双因素理论<span class="cite">（Herzberg et al., 1959）</span>（成就感、认可、责任等激励因素才能真正提高满意度）。方案不把人管得更好，而是把人支持得更好，当招聘人员从事务中解放出来，得到认可和支持的时候，他们才有能力把人文关怀带给候选人，从而形成良性循环。这也是我把员工福祉和候选人体验放在同一个设计图上的原因，<span class="mk">被善待的员工，才有可能去善待他人</span>。</p>
       <div class="tblwrap" style="margin:14px 0 0">
         <table>
           <colgroup><col style="width:26%"><col style="width:37%"><col style="width:37%"></colgroup>
@@ -561,7 +567,7 @@ tbody tr:nth-child(even){background:var(--soft)}
         <div class="st">阶段 04<br>结论 · 行动</div>
         <div>
           <h5>整合与重构</h5>
-          <p>把前三阶段的经验融合为一句工作哲学，即把重复交给机器，把判断留给自己，把责任放在肩上。经过四次迭代之后，我意识到技术焦虑的解药不是盲目的崇拜或者排斥，而是在批判的态度下进行着手。</p>
+          <p>把前三阶段的经验融合为一句工作哲学，即<span class="mk">把重复交给机器，把判断留给自己，把责任放在肩上</span>。经过四次迭代之后，我意识到技术焦虑的解药不是盲目的崇拜或者排斥，而是在批判的态度下进行着手。</p>
         </div>
       </div>
     </div>
@@ -579,17 +585,17 @@ tbody tr:nth-child(even){background:var(--soft)}
     <div class="road">
       <div class="phase">
         <div class="span">0 – 6 个月</div>
-        <h5>筑基：AI 素养与工具试点</h5>
+        <h5>筑基：<span class="key">AI 素养与工具试点</span></h5>
         <p>对提示词工程以及AI伦理进行系统学习，在岗位描述生成、候选人答疑这两个低风险场景中进行小规模的试用，建立可以重复使用的提示词库与操作规则。</p>
       </div>
       <div class="phase">
         <div class="span">6 – 12 个月</div>
-        <h5>深化：数据驱动的人才分析</h5>
+        <h5>深化：<span class="key">数据驱动的人才分析</span></h5>
         <p>建立招聘数据分析大屏（渠道转化、初筛通过率、候选人体验），用数据来发现流程中的问题以及存在的歧视；在内部推行AI事务分流。</p>
       </div>
       <div class="phase">
         <div class="span">12 – 24 个月</div>
-        <h5>跃迁：走向人才生态设计者</h5>
+        <h5><span class="key">跃迁：走向人才生态设计者</span></h5>
         <p>能够参加学校的人员发展计划工作，使“招聘福祉支持系统”得到实施；由过程管理方面转到具有技术、善于分析以及能够制定规章制度的管理人员上来。</p>
       </div>
     </div>
